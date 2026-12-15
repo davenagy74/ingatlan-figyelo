@@ -26,4 +26,4 @@ Read the script and configure local environment variables `TELEGRAM_TOKEN` and `
 ## Limitations
 External page layouts and availability can change. Respect website terms, access restrictions, rate limits and data protection requirements. This is a portfolio automation prototype, not a guaranteed listing service.
 
-[Portfolio case study](https://statikepkft.davenagy74.workers.dev/szoftverfejlesztes/ingatlanfigyelo/)
+[Portfolio case study](https://statikep.hu/szoftverfejlesztes/ingatlanfigyelo/)
